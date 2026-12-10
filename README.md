@@ -1,51 +1,172 @@
-<h1 align="center">Somyadeep Adhikari</h1>
+<!-- Header with animated wave -->
+<img width="100%" alt="Somyadeep Adhikari" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Somyadeep%20Adhikari&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
 
-<p align="center"><strong>Full-stack developer building web and mobile applications</strong></p>
+<div align="center">
+  
+<!-- Animated typing -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Flutter+Developer;Game+Dev+Enthusiast;Always+Learning+%F0%9F%9A%80" alt="Typing SVG">
 
+<!-- Animated coding GIF -->
+<div align="center">
+  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SomyadeepAdhikari/SomyadeepAdhikari/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SomyadeepAdhikari/SomyadeepAdhikari/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/SomyadeepAdhikari/SomyadeepAdhikari/output/github-snake.svg" />
+</picture>
+
+</div>
+
+<!-- Profile counters with custom styling -->
 <p align="center">
-  <a href="#selected-work">Selected work</a> ·
-  <a href="#technical-toolkit">Technical toolkit</a> ·
-  <a href="https://github.com/SomyadeepAdhikari/my-portfolio">Portfolio source</a> ·
-  <a href="https://github.com/SomyadeepAdhikari?tab=repositories">All repositories</a>
+  <img src="https://komarev.com/ghpvc/?username=SomyadeepAdhikari&label=Profile%20Views&color=brightgreen&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/SomyadeepAdhikari?label=Followers&style=for-the-badge&color=blue" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/SomyadeepAdhikari?label=Stars&style=for-the-badge&color=yellow" alt="GitHub stars" />
 </p>
 
----
+</div>
 
-I build Angular applications and backend APIs, and use Flutter to explore mobile experiences. My projects range from a university event platform with separate student and admin workflows to a multilingual chat app with voice input.
+<!-- About section with modern cards -->
+<div align="center">
 
-## Selected work
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="24"> **About Me**
 
-### CampusEventHub · Full-stack web application
+</div>
 
-A campus event platform where students discover and register for events, and admins manage registrations and review feedback. The project connects an Angular frontend with an Express API and MongoDB.
+<table align="center">
+<tr>
+<td width="50%">
 
-**Angular · TypeScript · Node.js · Express · MongoDB**  
-[View CampusEventHub on GitHub](https://github.com/SomyadeepAdhikari/CampusEventHub_Angular)
+### 🎯 **Current Focus**
+```yaml
+role: Full Stack Developer
+learning: Advanced System Design & Cloud Architecture
+building: Scalable Web Applications
+collaborating: Open Source Projects
+```
 
-### NeuraChat · Mobile AI assistant
+### 🌟 **Interests**
+- 🛠️ Building web and mobile applications
+- 💡 Contributing to open source
+- 🧠 Problem solving & algorithms
+- ☁️ Cloud-native technologies
 
-A Flutter chat application with speech-to-text input and multilingual translation, designed to let people interact with an AI assistant in their own language.
+</td>
+<td width="50%">
 
-**Flutter · Dart · Speech recognition · Translation**  
-[View NeuraChat on GitHub](https://github.com/SomyadeepAdhikari/NeuraChat)
+### 📊 **Quick Stats**
+<a href="https://github.com/SomyadeepAdhikari?tab=followers"><img src="https://img.shields.io/github/followers/SomyadeepAdhikari?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=5BCDEC" alt="GitHub followers" /></a>
+<a href="https://github.com/SomyadeepAdhikari?tab=repositories"><img src="https://img.shields.io/github/stars/SomyadeepAdhikari?style=for-the-badge&amp;logo=github&amp;label=Stars&amp;color=B24CF3" alt="GitHub stars" /></a>
 
-### Weather · Cross-platform app
+### 🎨 **Fun Facts**
+- 🎮 Gaming enthusiast
+- 📚 Continuous learner
+- 🎵 Music while coding
 
-A weather app for comparing current conditions and forecasts across saved cities. It uses Riverpod for state management and OpenWeather for forecast data.
+</td>
+</tr>
+</table>
 
-**Flutter · Dart · Riverpod · OpenWeather**  
-[View Weather on GitHub](https://github.com/SomyadeepAdhikari/Weather)
+<!-- Featured projects -->
+<h2 align="center">Featured Projects</h2>
 
-## Technical toolkit
+<table align="center">
+  <tr>
+    <td width="33%" valign="top">
+      <h3>CampusEventHub</h3>
+      <p>Campus events, student registrations, and admin analytics in one web app.</p>
+      <p><code>Angular</code> <code>Express</code> <code>MongoDB</code></p>
+      <a href="https://github.com/SomyadeepAdhikari/CampusEventHub_Angular">View project →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>NeuraChat</h3>
+      <p>A multilingual AI chat app with speech-to-text input and translation.</p>
+      <p><code>Flutter</code> <code>Dart</code></p>
+      <a href="https://github.com/SomyadeepAdhikari/NeuraChat">View project →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Weather</h3>
+      <p>Current conditions and forecasts for multiple saved cities.</p>
+      <p><code>Flutter</code> <code>Riverpod</code></p>
+      <a href="https://github.com/SomyadeepAdhikari/Weather">View project →</a>
+    </td>
+  </tr>
+</table>
 
-| Area | Tools |
-| --- | --- |
-| Web interfaces | Angular, TypeScript, React, JavaScript, Tailwind CSS |
-| APIs and data | Node.js, Express, MongoDB |
-| Mobile development | Flutter, Dart, Riverpod |
+<!-- Tech Stack with animated icons -->
+<div align="center">
 
-## Current focus
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="24"> **Tech Arsenal**
 
-I'm deepening my understanding of system design and cloud architecture, with an interest in how applications evolve from a working prototype into something easier to deploy and maintain. I’m also interested in contributing to open-source projects.
+<img src="https://skillicons.dev/icons?i=c,dart,flutter,js,ts,python,java,cpp,html,css,bootstrap,tailwind,react,angular,nodejs,express,mongodb,mysql,postgresql,aws,gcp,docker,kubernetes,git,vscode,postman,figma,&theme=dark&perline=8" />
 
-[Explore my repositories](https://github.com/SomyadeepAdhikari?tab=repositories) · [View my GitHub activity](https://github.com/SomyadeepAdhikari#js-contribution-activity)
+</div>
+
+<!-- Detailed skills in collapsible sections -->
+<details>
+<summary><b>🔧 Detailed Tech Stack</b></summary>
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+**Frontend**
+- ⚛️ React.js / Next.js
+- 🎨 Vue.js / Angular
+- 💅 Tailwind CSS / Bootstrap
+- 📱 Progressive Web Apps
+
+</td>
+<td valign="top" width="33%">
+
+**Backend**
+- 🟢 Node.js / Express
+- 🐍 Python / Django / Flask
+- ☕ Java / Spring Boot
+- 🗄️ RESTful APIs / GraphQL
+
+</td>
+<td valign="top" width="33%">
+
+**DevOps & Cloud**
+- ☁️ AWS / Google Cloud
+- 🐳 Docker / Kubernetes
+- 🔄 CI/CD Pipelines
+- 📊 Monitoring & Logging
+
+</td>
+</tr>
+</table>
+
+</details>
+
+<!-- GitHub activity -->
+<div align="center">
+
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" alt=""> **GitHub Activity**
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=SomyadeepAdhikari&theme=tokyonight&hide_border=true&stroke=0000&background=0D1117&ring=5BCDEC&fire=5BCDEC&currStreakNum=FFFFFF&currStreakLabel=5BCDEC&sideNums=FFFFFF&sideLabels=5BCDEC&dates=FFFFFF" alt="GitHub Streak" />
+
+<p><a href="https://github.com/SomyadeepAdhikari#js-contribution-activity"><img src="https://img.shields.io/badge/Contribution%20history-5BCDEC?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Contribution history" /></a> <a href="https://github.com/SomyadeepAdhikari?tab=achievements"><img src="https://img.shields.io/badge/Achievements-B24CF3?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Achievements" /></a></p>
+</div>
+
+<!-- Connect -->
+<h2 align="center">Let's Connect!</h2>
+
+<p align="center">
+  <a href="https://github.com/SomyadeepAdhikari?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories" /></a>
+  <a href="https://github.com/SomyadeepAdhikari/my-portfolio"><img src="https://img.shields.io/badge/Portfolio_Source-6C4AB6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio source" /></a>
+</p>
+
+<!-- Footer with wave animation -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BCDEC,100:B24CF3&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontColor=ffffff&animation=twinkling&fontAlignY=75" width="100%" alt="Footer" />
+
+<!-- Visitor counter -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=4000&pause=3000&color=5BCDEC&center=true&vCenter=true&width=300&height=20&lines=Happy+Coding!+%F0%9F%9A%80;Let's+build+something+amazing+together!;Open+to+collaboration+%F0%9F%A4%9D" alt="Footer message" />
+</div>
+
+<div align="center">
+  <h3>💖 Thanks for visiting my profile! Happy coding! 💖</h3>
+  <p>⭐ Star some repositories if you find them interesting!</p>
+</div>
