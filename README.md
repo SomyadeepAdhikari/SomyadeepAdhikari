@@ -72,23 +72,26 @@ collaborating: Open Source Projects
 
 <table align="center">
   <tr>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/Full--stack%20web-9B2C63?style=for-the-badge&amp;logo=angular&amp;logoColor=white" alt="Full-stack web" />
       <h3>CampusEventHub</h3>
-      <p>Campus events, student registrations, and admin analytics in one web app.</p>
-      <p><code>Angular</code> <code>Express</code> <code>MongoDB</code></p>
-      <a href="https://github.com/SomyadeepAdhikari/CampusEventHub_Angular">View project →</a>
+      <p>Campus events, student registrations, and admin analytics.</p>
+      <p><img src="https://skillicons.dev/icons?i=angular,nodejs,mongodb&amp;theme=dark" height="32" alt="Angular, Node.js, and MongoDB" /></p>
+      <a href="https://github.com/SomyadeepAdhikari/CampusEventHub_Angular"><img src="https://img.shields.io/badge/View_Code-9B2C63?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View CampusEventHub source code" /></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/Voice%20and%20AI-6C4AB6?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Voice and AI" />
       <h3>NeuraChat</h3>
-      <p>A multilingual AI chat app with speech-to-text input and translation.</p>
-      <p><code>Flutter</code> <code>Dart</code></p>
-      <a href="https://github.com/SomyadeepAdhikari/NeuraChat">View project →</a>
+      <p>Voice input and multilingual translation in a Flutter chat app.</p>
+      <p><img src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" height="32" alt="Flutter and Dart" /></p>
+      <a href="https://github.com/SomyadeepAdhikari/NeuraChat"><img src="https://img.shields.io/badge/View_Code-6C4AB6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View NeuraChat source code" /></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="33%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/Forecasts-176D87?style=for-the-badge&amp;logo=openweathermap&amp;logoColor=white" alt="Forecasts" />
       <h3>Weather</h3>
-      <p>Current conditions and forecasts for multiple saved cities.</p>
-      <p><code>Flutter</code> <code>Riverpod</code></p>
-      <a href="https://github.com/SomyadeepAdhikari/Weather">View project →</a>
+      <p>Current conditions and forecasts for saved cities.</p>
+      <p><img src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" height="32" alt="Flutter and Dart" /></p>
+      <a href="https://github.com/SomyadeepAdhikari/Weather"><img src="https://img.shields.io/badge/View_Code-176D87?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View Weather source code" /></a>
     </td>
   </tr>
 </table>
