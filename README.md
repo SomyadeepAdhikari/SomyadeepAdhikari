@@ -3,6 +3,8 @@
 
 <div align="center">
   
+<p><img src="./assets/sa-monogram.svg" width="32" height="32" alt="SA monogram" /></p>
+
 <!-- Animated typing -->
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Computer+Science+Student;Flutter+Developer;Game+Dev+Enthusiast;Always+Learning+%F0%9F%9A%80" alt="Typing SVG">
 
@@ -37,7 +39,7 @@
   <tr>
     <td align="center" valign="middle" width="50%">
       <p><img src="https://img.shields.io/badge/Current_Focus-6C4AB6?style=for-the-badge" alt="Current focus" /></p>
-      <p><img src="https://skillicons.dev/icons?i=angular,flutter&amp;theme=dark" height="32" alt="Angular and Flutter" /></p>
+      <p><img src="./assets/about-devices.svg" width="110" alt="Browser window and mobile phone" /></p>
       <strong>Full-stack web and mobile</strong><br>
       <sub>Learning system design and cloud architecture</sub>
     </td>
@@ -49,27 +51,29 @@
   </tr>
 </table>
 
+<p align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></p>
+
 <!-- Featured projects -->
 <h2 align="center">Featured Projects</h2>
 
 <table align="center">
   <tr>
     <td width="33%" align="center" valign="top">
-      <img src="https://img.shields.io/badge/Full--stack%20web-9B2C63?style=for-the-badge&amp;logo=angular&amp;logoColor=white" alt="Full-stack web" />
+      <img src="./assets/campus-cover.svg" width="220" alt="Calendar and checkmark" />
       <h3>CampusEventHub</h3>
       <p>Campus events, student registrations, and admin analytics.</p>
       <p><img src="https://skillicons.dev/icons?i=angular,nodejs,mongodb&amp;theme=dark" height="32" alt="Angular, Node.js, and MongoDB" /></p>
       <a href="https://github.com/SomyadeepAdhikari/CampusEventHub_Angular"><img src="https://img.shields.io/badge/View_Code-9B2C63?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View CampusEventHub source code" /></a>
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="https://img.shields.io/badge/Voice%20and%20AI-6C4AB6?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Voice and AI" />
+      <img src="./assets/neurachat-cover.svg" width="220" alt="Chat bubble with an audio waveform" />
       <h3>NeuraChat</h3>
       <p>Voice input and multilingual translation in a Flutter chat app.</p>
       <p><img src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" height="32" alt="Flutter and Dart" /></p>
       <a href="https://github.com/SomyadeepAdhikari/NeuraChat"><img src="https://img.shields.io/badge/View_Code-6C4AB6?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View NeuraChat source code" /></a>
     </td>
     <td width="33%" align="center" valign="top">
-      <img src="https://img.shields.io/badge/Forecasts-176D87?style=for-the-badge&amp;logo=openweathermap&amp;logoColor=white" alt="Forecasts" />
+      <img src="./assets/weather-cover.svg" width="220" alt="Cloud, sun, and forecast line" />
       <h3>Weather</h3>
       <p>Current conditions and forecasts for saved cities.</p>
       <p><img src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" height="32" alt="Flutter and Dart" /></p>
@@ -77,6 +81,8 @@
     </td>
   </tr>
 </table>
+
+<p align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></p>
 
 <!-- Technology stack -->
 <div align="center">
@@ -136,6 +142,8 @@
   </tr>
 </table>
 
+<p align="center"><img src="./assets/section-divider.svg" width="100%" alt="" /></p>
+
 <!-- GitHub activity -->
 <div align="center">
 
@@ -153,6 +161,8 @@
   <a href="https://github.com/SomyadeepAdhikari?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub repositories" /></a>
   <a href="https://github.com/SomyadeepAdhikari/my-portfolio"><img src="https://img.shields.io/badge/Portfolio_Source-6C4AB6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Portfolio source" /></a>
 </p>
+
+<p align="center"><img src="./assets/sa-monogram.svg" width="28" height="28" alt="" /></p>
 
 <!-- Footer with wave animation -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BCDEC,100:B24CF3&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontColor=ffffff&animation=twinkling&fontAlignY=75" width="100%" alt="Footer" />
