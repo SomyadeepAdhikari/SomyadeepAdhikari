@@ -26,45 +26,27 @@
 
 </div>
 
-<!-- About section with modern cards -->
+<!-- About section with visual cards -->
 <div align="center">
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="24"> **About Me**
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&amp;rid=giphy.gif" width="24" alt=""> **About Me**
 
 </div>
 
-<table align="center">
-<tr>
-<td width="50%">
-
-### 🎯 **Current Focus**
-```yaml
-role: Full Stack Developer
-learning: Advanced System Design & Cloud Architecture
-building: Scalable Web Applications
-collaborating: Open Source Projects
-```
-
-### 🌟 **Interests**
-- 🛠️ Building web and mobile applications
-- 💡 Contributing to open source
-- 🧠 Problem solving & algorithms
-- ☁️ Cloud-native technologies
-
-</td>
-<td width="50%">
-
-### 📊 **Quick Stats**
-<a href="https://github.com/SomyadeepAdhikari?tab=followers"><img src="https://img.shields.io/github/followers/SomyadeepAdhikari?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=5BCDEC" alt="GitHub followers" /></a>
-<a href="https://github.com/SomyadeepAdhikari?tab=repositories"><img src="https://img.shields.io/github/stars/SomyadeepAdhikari?style=for-the-badge&amp;logo=github&amp;label=Stars&amp;color=B24CF3" alt="GitHub stars" /></a>
-
-### 🎨 **Fun Facts**
-- 🎮 Gaming enthusiast
-- 📚 Continuous learner
-- 🎵 Music while coding
-
-</td>
-</tr>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/Current_Focus-6C4AB6?style=for-the-badge" alt="Current focus" /></p>
+      <p><img src="https://skillicons.dev/icons?i=angular,flutter&amp;theme=dark" height="32" alt="Angular and Flutter" /></p>
+      <strong>Full-stack web and mobile</strong><br>
+      <sub>Learning system design and cloud architecture</sub>
+    </td>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/GitHub_Stats-176D87?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub stats" /></p>
+      <p><a href="https://github.com/SomyadeepAdhikari?tab=followers"><img src="https://img.shields.io/github/followers/SomyadeepAdhikari?style=for-the-badge&amp;logo=github&amp;label=Followers&amp;color=5BCDEC" alt="GitHub followers" /></a>
+      <a href="https://github.com/SomyadeepAdhikari?tab=repositories"><img src="https://img.shields.io/github/stars/SomyadeepAdhikari?style=for-the-badge&amp;logo=github&amp;label=Stars&amp;color=B24CF3" alt="GitHub stars" /></a></p>
+    </td>
+  </tr>
 </table>
 
 <!-- Featured projects -->
