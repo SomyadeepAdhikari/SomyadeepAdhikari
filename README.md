@@ -96,52 +96,24 @@ collaborating: Open Source Projects
   </tr>
 </table>
 
-<!-- Tech Stack with animated icons -->
+<!-- Technology stack -->
 <div align="center">
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="24"> **Tech Arsenal**
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&amp;rid=giphy.gif" width="24" alt=""> **Technology Stack**
 
-<img src="https://skillicons.dev/icons?i=c,dart,flutter,js,ts,python,java,cpp,html,css,bootstrap,tailwind,react,angular,nodejs,express,mongodb,mysql,postgresql,aws,gcp,docker,kubernetes,git,vscode,postman,figma,&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=angular,ts,scss,nodejs,express,mongodb,flutter,dart&amp;theme=dark&amp;perline=8" alt="Angular, TypeScript, Sass, Node.js, Express, MongoDB, Flutter, and Dart" />
 
 </div>
 
-<!-- Detailed skills in collapsible sections -->
-<details>
-<summary><b>🔧 Detailed Tech Stack</b></summary>
+### Detailed app stack
 
-<table>
-<tr>
-<td valign="top" width="33%">
+| Project | Interface and state | APIs and data |
+| :--- | :--- | :--- |
+| **CampusEventHub** | **Angular · TypeScript · SCSS · RxJS**<br>Student and admin dashboards, event registration, and Chart.js analytics. | **Node.js · Express · MongoDB · Mongoose**<br>REST endpoints for events and registration, JWT authentication, and Zod validation. |
+| **NeuraChat** | **Flutter · Dart**<br>A chat interface with Markdown rendering, voice input, and multilingual translation. | **Hugging Face · HTTP · SharedPreferences**<br>Model requests and locally stored app preferences. |
+| **Weather** | **Flutter · Dart · Riverpod · GoRouter**<br>Weather screens, state management, navigation, and Lottie animations. | **OpenWeather · HTTP · SharedPreferences**<br>Forecast data and locally saved cities, units, and settings. |
 
-**Frontend**
-- ⚛️ React.js / Next.js
-- 🎨 Vue.js / Angular
-- 💅 Tailwind CSS / Bootstrap
-- 📱 Progressive Web Apps
-
-</td>
-<td valign="top" width="33%">
-
-**Backend**
-- 🟢 Node.js / Express
-- 🐍 Python / Django / Flask
-- ☕ Java / Spring Boot
-- 🗄️ RESTful APIs / GraphQL
-
-</td>
-<td valign="top" width="33%">
-
-**DevOps & Cloud**
-- ☁️ AWS / Google Cloud
-- 🐳 Docker / Kubernetes
-- 🔄 CI/CD Pipelines
-- 📊 Monitoring & Logging
-
-</td>
-</tr>
-</table>
-
-</details>
+**Testing and tooling** · Angular CLI, Vitest, Jest, and Supertest for CampusEventHub. Flutter’s testing tools for NeuraChat and Weather.
 
 <!-- GitHub activity -->
 <div align="center">
