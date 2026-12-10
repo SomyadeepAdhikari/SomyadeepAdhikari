@@ -99,21 +99,29 @@ collaborating: Open Source Projects
 <!-- Technology stack -->
 <div align="center">
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&amp;rid=giphy.gif" width="24" alt=""> **Technology Stack**
-
-<img src="https://skillicons.dev/icons?i=angular,ts,scss,nodejs,express,mongodb,flutter,dart&amp;theme=dark&amp;perline=8" alt="Angular, TypeScript, Sass, Node.js, Express, MongoDB, Flutter, and Dart" />
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&amp;rid=giphy.gif" width="24" alt=""> **Detailed Tech Stack**
 
 </div>
 
-### Detailed app stack
-
-| Project | Interface and state | APIs and data |
-| :--- | :--- | :--- |
-| **CampusEventHub** | **Angular · TypeScript · SCSS · RxJS**<br>Student and admin dashboards, event registration, and Chart.js analytics. | **Node.js · Express · MongoDB · Mongoose**<br>REST endpoints for events and registration, JWT authentication, and Zod validation. |
-| **NeuraChat** | **Flutter · Dart**<br>A chat interface with Markdown rendering, voice input, and multilingual translation. | **Hugging Face · HTTP · SharedPreferences**<br>Model requests and locally stored app preferences. |
-| **Weather** | **Flutter · Dart · Riverpod · GoRouter**<br>Weather screens, state management, navigation, and Lottie animations. | **OpenWeather · HTTP · SharedPreferences**<br>Forecast data and locally saved cities, units, and settings. |
-
-**Testing and tooling** · Angular CLI, Vitest, Jest, and Supertest for CampusEventHub. Flutter’s testing tools for NeuraChat and Weather.
+<table align="center" width="100%">
+  <tr>
+    <td align="center" valign="middle" width="33%">
+      <p><img src="https://img.shields.io/badge/Web-9B2C63?style=for-the-badge" alt="Web" /></p>
+      <p><img src="https://skillicons.dev/icons?i=angular,react,ts&amp;theme=dark" height="40" alt="" /></p>
+      <sub>Angular · React · TypeScript</sub>
+    </td>
+    <td align="center" valign="middle" width="33%">
+      <p><img src="https://img.shields.io/badge/Backend-6C4AB6?style=for-the-badge" alt="Backend" /></p>
+      <p><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&amp;theme=dark" height="40" alt="" /></p>
+      <sub>Node.js · Express · MongoDB</sub>
+    </td>
+    <td align="center" valign="middle" width="33%">
+      <p><img src="https://img.shields.io/badge/Mobile-176D87?style=for-the-badge" alt="Mobile" /></p>
+      <p><img src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" height="40" alt="" /></p>
+      <sub>Flutter · Dart · Riverpod</sub>
+    </td>
+  </tr>
+</table>
 
 <!-- GitHub activity -->
 <div align="center">
