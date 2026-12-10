@@ -105,20 +105,51 @@ collaborating: Open Source Projects
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" valign="middle" width="33%">
-      <p><img src="https://img.shields.io/badge/Web-9B2C63?style=for-the-badge" alt="Web" /></p>
-      <p><img src="https://skillicons.dev/icons?i=angular,react,ts&amp;theme=dark" height="40" alt="" /></p>
-      <sub>Angular · React · TypeScript</sub>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/Web_interfaces-9B2C63?style=for-the-badge" alt="Web interfaces" /></p>
+      <p><img src="https://skillicons.dev/icons?i=angular,react,nextjs,vue&amp;theme=dark" height="32" alt="" /></p>
+      <sub>Angular · React · Next.js · Vue · PWA</sub>
     </td>
-    <td align="center" valign="middle" width="33%">
-      <p><img src="https://img.shields.io/badge/Backend-6C4AB6?style=for-the-badge" alt="Backend" /></p>
-      <p><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&amp;theme=dark" height="40" alt="" /></p>
-      <sub>Node.js · Express · MongoDB</sub>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/Web_styling-9B2C63?style=for-the-badge" alt="Web styling" /></p>
+      <p><img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap&amp;theme=dark" height="32" alt="" /></p>
+      <sub>HTML · CSS · Tailwind CSS · Bootstrap</sub>
     </td>
-    <td align="center" valign="middle" width="33%">
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/Backend_and_APIs-6C4AB6?style=for-the-badge" alt="Backend and APIs" /></p>
+      <p><img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,spring,graphql&amp;theme=dark" height="32" alt="" /></p>
+      <sub>Node.js · Express · Django · Flask · Spring Boot · GraphQL · REST</sub>
+    </td>
+    <td align="center" valign="middle" width="50%">
       <p><img src="https://img.shields.io/badge/Mobile-176D87?style=for-the-badge" alt="Mobile" /></p>
-      <p><img src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" height="40" alt="" /></p>
+      <p><img src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" height="32" alt="" /></p>
       <sub>Flutter · Dart · Riverpod</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/Databases-176D87?style=for-the-badge" alt="Databases" /></p>
+      <p><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&amp;theme=dark" height="32" alt="" /></p>
+      <sub>MongoDB · MySQL · PostgreSQL</sub>
+    </td>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/Cloud_and_DevOps-6C4AB6?style=for-the-badge" alt="Cloud and DevOps" /></p>
+      <p><img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes&amp;theme=dark" height="32" alt="" /></p>
+      <sub>AWS · Google Cloud · Docker · Kubernetes · CI/CD · Monitoring</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/Languages-9B2C63?style=for-the-badge" alt="Languages" /></p>
+      <p><img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp&amp;theme=dark" height="32" alt="" /></p>
+      <sub>JavaScript · TypeScript · Python · Java · C · C++</sub>
+    </td>
+    <td align="center" valign="middle" width="50%">
+      <p><img src="https://img.shields.io/badge/Developer_and_design_tools-176D87?style=for-the-badge" alt="Developer and design tools" /></p>
+      <p><img src="https://skillicons.dev/icons?i=git,vscode,postman,figma&amp;theme=dark" height="32" alt="" /></p>
+      <sub>Git · VS Code · Postman · Figma</sub>
     </td>
   </tr>
 </table>
